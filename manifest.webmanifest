@@ -1,0 +1,18 @@
+{
+  "name": "Sancak Ligi · Banner League",
+  "short_name": "Sancak Ligi",
+  "description": "Ortaçağın Football Manager'ı: komutan transfer et, savaşı canlı yönet. The Football Manager of the Middle Ages.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b2a4a",
+  "theme_color": "#1b2a4a",
+  "lang": "tr",
+  "categories": ["games", "strategy"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
